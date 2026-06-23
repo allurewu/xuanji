@@ -1,0 +1,6 @@
+{
+  "name": "AI 宝宝起名",
+  "description": "结合中国传统生辰八字、五行五格、诗词经典以及现代星座性格测试的智能宝宝起名与灵感助手。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

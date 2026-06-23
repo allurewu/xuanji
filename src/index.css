@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Serif+SC:wght@300;400;500;600;700&family=ZCOOL+XiaoWei&display=swap');
+
+@theme {
+  --font-serif: "Noto Serif SC", serif;
+  --font-calligraphy: "ZCOOL XiaoWei", serif;
+}
+
+/* Custom background animations and styles */
+.parchment-bg {
+  background-color: #fbf9f6;
+  background-image: radial-gradient(#efe8df 1.5px, transparent 0),
+                    radial-gradient(#efe8df 1.5px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Mystic cosmic Bagua dark theme background */
+.mystic-dark-bg {
+  background-color: #0b0c10;
+  background-image: 
+    radial-gradient(circle at 50% 15%, rgba(185, 28, 28, 0.15) 0%, transparent 60%),
+    radial-gradient(circle at 10% 80%, rgba(217, 119, 6, 0.08) 0%, transparent 40%),
+    radial-gradient(#1f212a 1.2px, transparent 0);
+  background-size: 100% 100%, 100% 100%, 32px 32px;
+}
+
+.china-red-border {
+  border-color: #b91c1c;
+}
+
+.china-stamp {
+  border: 2.5px solid #b91c1c;
+  color: #b91c1c;
+  font-family: 'ZCOOL XiaoWei', serif;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  background-color: rgba(254, 242, 242, 0.95);
+}
+
+.china-stamp-dark {
+  border: 2.5px solid #fbbf24;
+  color: #fbbf24;
+  font-family: 'ZCOOL XiaoWei', serif;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  background-color: rgba(15, 12, 10, 0.95);
+}
+
+/* Decorative cloud lines and patterns */
+.tai-chi-glow {
+  box-shadow: 0 0 25px rgba(217, 119, 6, 0.3);
+}
+
+.vintage-gold-text {
+  background: linear-gradient(to right, #fef08a, #f59e0b, #d97706);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.vintage-ink-text {
+  background: linear-gradient(to right, #451a03, #0c0a09);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Classic scrollbar style matching the ancient parchment / cosmic themes */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d9770640;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b91ca840;
+}
